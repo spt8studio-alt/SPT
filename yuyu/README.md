@@ -28,7 +28,9 @@ docker run -d --name yuyu -p 8838:8838 -v yuyu-data:/data --restart unless-stopp
 
 ## 线上版
 
-线上多人版本正在部署，完成后会在仓库首页补充访问链接。GitHub保存前端和服务端源码；实际画作由运行中的服务保存。
+[点击打开线上多人鱼缸](https://goldfish-garden-20261202.sptstudio.chatgpt.site)。
+
+GitHub保存前端和服务端源码；实际画作由运行中的服务保存。线上版与本机版数据独立。云端适配源码见 `../yuyu-cloud`。
 
 ## 数据
 
