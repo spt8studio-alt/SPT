@@ -1,0 +1,7 @@
+node_modules/
+local-dist/
+local-app/data/
+data/
+*.sqlite*
+.env*
+*.log
